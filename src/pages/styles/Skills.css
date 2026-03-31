@@ -1,0 +1,23 @@
+:root {
+  --scan-bg: #090914;
+  --scan-line: #8f9aff;
+  --scan-glow: #c8cfff;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(173, 194, 255, 0.12), transparent 36%),
+    radial-gradient(circle at 80% 0%, rgba(143, 154, 255, 0.16), transparent 32%),
+    var(--scan-bg);
+  color: var(--scan-glow);
+}
+
+.container {
+  width: min(100%, 1200px);
+  min-height: calc(100vh - 4rem);
+  padding: 1rem;
+  margin: 2rem auto;
+  box-sizing: border-box;
+}

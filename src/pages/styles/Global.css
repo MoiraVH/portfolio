@@ -1,0 +1,56 @@
+:root {
+  --scan-bg: #090914;
+  --scan-line: #8f9aff;
+  --scan-glow: #c8cfff;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(173, 194, 255, 0.12), transparent 36%),
+    radial-gradient(circle at 80% 0%, rgba(143, 154, 255, 0.16), transparent 32%),
+    var(--scan-bg);
+  color: var(--scan-glow);
+}
+
+.container {
+  width: min(100%, 1200px);
+  min-height: calc(100vh - 4rem);
+  padding: 1rem;
+  margin: 2rem auto;
+  box-sizing: border-box;
+}
+
+.dossier {
+  border: 2px solid var(--scan-line);
+  box-shadow: 0 0 22px rgba(143, 154, 255, 0.34);
+  background: rgba(7, 10, 23, 0.72);
+}
+
+.dossier-topbar {
+  height: 54px;
+  border-bottom: 2px solid var(--scan-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 1rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.dossier-topbar p {
+  margin: 0;
+}
+
+.topbar-chip {
+  border: 1px solid var(--scan-line);
+  padding: 0.2rem 0.45rem;
+  font-size: 0.74rem;
+}
+
+.dossier-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 2px solid var(--scan-line);
+}
